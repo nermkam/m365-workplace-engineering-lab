@@ -11,9 +11,9 @@ Schwerpunkte & Technologien
 
 Repository-Struktur (in Arbeit)
 
-• /01-PowerShell-Automation – Admin-Skripte für Client-Health, Bulk-User-Onboarding und MFA-Audits
-• /02-Intune-App-Packaging – Stille Software-Pakete (.intunewin & PSADT) inklusive Detection Rules
-• /03-Windows-Autopilot-Security – Zero-Touch Deployment & Conditional Access Baselines
-• /04-Azure-Exchange-AVD – Mailflow-Security, Hybrid AD Setup & Cloud-Architektur-Skizzen
-• /05-ServiceNow-ITSM – Katalog-Formulare & automatisierte Genehmigungs-Workflows nach ITIL 4
+• /01-PowerShell-Automation - Admin-Skripte für Client-Health, Bulk-User-Onboarding und MFA-Audits
+• /02-Intune-App-Packaging - Stille Software-Pakete (.intunewin & PSADT) inklusive Detection Rules
+• /03-Windows-Autopilot-Security - Zero-Touch Deployment & Conditional Access Baselines
+• /04-Azure-Exchange-AVD - Mailflow-Security, Hybrid AD Setup & Cloud-Architektur-Skizzen
+• /05-ServiceNow-ITSM - Katalog-Formulare & automatisierte Genehmigungs-Workflows nach ITIL 4
 Hinweis: Alle Skripte und Dokumentationen wurden in einer isolierten Testumgebung erstellt und enthalten keinerlei produktive Kundendaten.
