@@ -9,7 +9,7 @@ Willkommen in meinem technischen Praxis-Repository. Als gelernter **Informatiker
 - **M365 & Cloud Services:** Exchange Online (Mailflow & SPF/DKIM/DMARC), Microsoft Teams, SharePoint Online, Azure Virtual Desktop (AVD) Basics
 - **Automation & ITSM:** PowerShell (Microsoft Graph), Power Automate, ServiceNow Administration & Workflows (ITIL 4)
 
-## Repository-Struktur (in Arbeit)
+## Repository-Struktur
 
 - `/01-PowerShell-Automation` - Admin-Skripte für Client-Health, Bulk-User-Onboarding und MFA-Audits
 - `/02-Intune-App-Packaging` - Stille Software-Pakete (`.intunewin` & PSADT) inklusive Detection Rules
