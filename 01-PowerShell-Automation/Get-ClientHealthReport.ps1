@@ -5,7 +5,7 @@
     Prueft OS-Version, Uptime, Arbeitsspeicher, freien Speicherplatz auf Laufwerk C:
     sowie den Status wichtiger System- und Endpoint-Dienste (Windows Update, Defender, Intune).
 .AUTHOR
-    Nermin Kamber (Informatiker EFZ / ITIL 4)
+    Nermin Kamber
 #>
 
 $ComputerName = $env:COMPUTERNAME
